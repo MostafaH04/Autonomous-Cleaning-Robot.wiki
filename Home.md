@@ -1,6 +1,7 @@
 # Autonomous-Cleaning-Robot (V8-Roomba)🧹🚨
 
 ![image](https://media.discordapp.net/attachments/1034262061577945100/1148242776849391616/image.png?width=400&height=300)
+![image](https://media.discordapp.net/attachments/779417429126152203/1152750586933026817/Untitled_Diagram.drawio_3.png?width=2296&height=1184)
 
 ## Introduction
 V8-Roomba is an autonomous cleaning robot project that is currently under development. It currently uses 4 geared DC motors controlled by 2 L298N motor drivers, 2 MPU6050 6-Axis IMUs used to estimate the robot's position and a Raspberry Pi 3A+ running ROS Humble which is also connected to the onboard camera used for monocular vSLAM.
